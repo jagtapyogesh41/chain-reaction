@@ -1,0 +1,1 @@
+enum BoxSize { normal, small }
